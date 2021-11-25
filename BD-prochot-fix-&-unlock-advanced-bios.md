@@ -1,1 +1,3 @@
-Welcome to the Lenovo-500-14idb wiki!
+RU:
+Столкнулся с тем, что ноутбук включает занижение частоты до 0,48ггц при подключении зарядки из-за bd prochot. Можно решать проблему с помощью Throttlestop, но лучше разлочить биос.
+[Разлочка биоса](https://patrikesn.wordpress.com/tag/bios-unlock-guide/), если кратко
