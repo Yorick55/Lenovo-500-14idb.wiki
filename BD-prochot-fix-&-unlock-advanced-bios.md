@@ -11,6 +11,8 @@ RU:
 ![](https://github.com/Yorick55/Lenovo-500-14idb/blob/main/pics_for_instruction/1change.png)
 В bios появилась вкладка advanced, где надо пройти по пути и указать следующее: Thermal configuration -> CPU Thermal configuration -> Bi-directional prochot -> disable. BD prochot отключен и больше не тормозит ноутбук.
 
+
+
 EN:  
 The problem is that the laptop (Lenovo yoga 500-14idb) turns on BD-prochot every time I plug in charger. Throttle stop utility is not better way to solv the problem. Clover loader patch is better, but unlock Advanced bios setting is the best way.  
 [Bios unlock](https://patrikesn.wordpress.com/tag/bios-unlock-guide/), short instruction  
